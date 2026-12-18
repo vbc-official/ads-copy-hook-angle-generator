@@ -1,0 +1,17 @@
+{
+  "name": "ads-copy-hook-angle-generator",
+  "displayName": "Ma trận 12 góc Hook quảng cáo theo tầng nhận thức khách hàng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-copy-hook-angle-generator",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Ma trận 12 góc Hook quảng cáo theo tầng nhận thức khách hàng - Xây dựng ma trận 12 góc tiếp cận (Ad Angles & Hooks) dựa trên 5 tầng nhận thức khách | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-copy-hook-angle-generator cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-copy-hook-angle-generator"
+  ]
+}
